@@ -17,7 +17,7 @@ cd ~
 
 # Install AUR packages
 # yay -S xrdp xorgxrdp --noconfirm
-yay -S helium-browser-bin arch-update --noconfirm
+yay -S helium-browser-bin arch-update-cli --noconfirm
 
 # Make scripts executable
 chmod +x ./archsetup/initialgithubclone.sh
