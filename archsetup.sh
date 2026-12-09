@@ -9,18 +9,18 @@ sudo pacman -Syu
 sudo pacman -S --needed git base-devel xorg xorg-xinit xorg-xrandr xorg-xset ranger vim nautilus fastfetch bluez blueman ttf-jetbrains-mono htop librewolf tailscale syncthing --noconfirm
 # sudo pacman -S --needed stow github-cli remmina freerdp
 
-Install yay
-git clone https://aur.archlinux.org/yay.git ~/.config/yay
-cd ~/.config/yay
-makepkg -si
-cd ~
+# Install yay
+# git clone https://aur.archlinux.org/yay.git ~/.config/yay
+# cd ~/.config/yay
+# makepkg -si
+# cd ~
 
 # Install AUR packages
 # yay -S xrdp xorgxrdp --noconfirm
-yay -S helium-browser-bin arch-update-cli --noconfirm
+# yay -S helium-browser-bin arch-update-cli --noconfirm
 
 # Make scripts executable
-chmod +x ./archsetup/initialgithubclone.sh
+# chmod +x ./archsetup/initialgithubclone.sh
 # chmod +x ./archsetup/dwm.sh
 # chmod +x /archsetup.bspwm.sh
 # chmod +x ./archsetup/xinitrc.sh
@@ -28,7 +28,7 @@ chmod +x ./archsetup/initialgithubclone.sh
 # chmod +x ./archsetup/tailscale.sh
 
 # Clone dotfiles from Github
-./archsetup/initialgithubclone.sh
+# ./archsetup/initialgithubclone.sh
 
 # Turn on Tailscale
 # ./archsetup/tailscale.sh
